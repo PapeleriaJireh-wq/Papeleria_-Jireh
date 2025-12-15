@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papelería Jireh - Cuautitlán</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-icon">📚</div>
+                <div>
+                    <h1>Papelería Jireh</h1>
+                    <p>Cuautitlán • Material Escolar</p>
+                </div>
+            </div>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+                <a href="https://papeleriajireh-wq.github.io/prueba2/?authuser=0" target="_blank" class="btn-catalogo">Catálogo</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h2>Todo para tu <span class="gradient-text">Escuela y Oficina</span></h2>
+            <p>En <strong>Papelería Jireh</strong> encuentras material escolar, de oficina, artístico y recreativo. Los mejores precios en Cuautitlán.</p>
+            <div class="buttons">
+                <a href="https://papeleriajireh-wq.github.io/prueba2/?authuser=0" target="_blank" class="btn-primary">
+                    <i class="fas fa-shopping-cart"></i> Ver Catálogo Completo
+                </a>
+                <a href="#productos" class="btn-secondary">
+                    Nuestros Productos <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="products">
+        <div class="container">
+            <h2>Lo que Encontrarás</h2>
+            <p>Productos de calidad para todas tus necesidades</p>
+            
+            <div class="categories">
+                <div class="category-card">
+                    <div class="category-icon">📚</div>
+                    <h3>Material Escolar</h3>
+                    <p>Cuadernos, mochilas, lápices, plumas y todo para estudiantes</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">💼</div>
+                    <h3>Artículos de Oficina</h3>
+                    <p>Suministros profesionales para empresas y negocios</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <h3>Material Artístico</h3>
+                    <p>Pinturas, pinceles y todo para creativos</p>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-icon">🎲</div>
+                    <h3>Productos Recreativos</h3>
+                    <p>Juegos, manualidades y entretenimiento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2>¡Visítanos!</h2>
+            <p>Estamos aquí para ayudarte</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Dirección</h3>
+                    <p>Paseos del Bosque, Cuautitlán de Romero Rubio</p>
+                    <p>Estado de México, C.P. 54850</p>
+                    
+                    <h3><i class="fas fa-clock"></i> Horario</h3>
+                    <p><strong>Lunes a Viernes:</strong> 9:00 AM - 7:00 PM</p>
+                    <p><strong>Sábados:</strong> 8:00 AM - 3:00 PM</p>
+                    <p><strong>Domingos:</strong> Cerrado</p>
+                    
+                    <h3><i class="fas fa-phone"></i> Contacto</h3>
+                    <p><strong>Teléfono:</strong> (55) 5244-5678</p>
+                    <p><strong>WhatsApp:</strong> 55-1234-5678</p>
+                    <p><strong>Email:</strong> contacto@papeleriajireh.com</p>
+                </div>
+                
+                <div class="social">
+                    <h3>Síguenos en Redes</h3>
+                    <div class="social-buttons">
+                        <a href="https://www.facebook.com/papejireh16/" target="_blank" class="social-btn facebook">
+                            <i class="fab fa-facebook"></i> Facebook
+                        </a>
+                        <a href="https://www.instagram.com/_papeleriajireh/" target="_blank" class="social-btn instagram">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Papelería Jireh. Todos los derechos reservados.</p>
+            <p>📞 (55) 5244-5678 • 📍 Paseos del Bosque, Cuautitlán</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Menú fijo
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
